@@ -174,8 +174,8 @@ def welcome():
     <p>An interactive Python-based revision and examination platform covering key concepts of Parallel and Distributed Computing.</p>
     <hr style="border-color:#ffffff55">
     <p><b>Created &amp; Developed By</b></p>
-    <p style="font-size:1.2rem"><b>Zainab Intizar  BSIT/FA23/519</b></p>
-    <p style="font-size:1.2rem"><b>Tababa Ali  BSIT/FA23/501</b></p>
+    <p style="font-size:1.2rem"><b>Zainab Intizar    BSIT/FA23/519</b></p>
+    <p style="font-size:1.2rem"><b>Tababa Ali        BSIT/FA23/501</b></p>
     </div>''',unsafe_allow_html=True)
     a,b,c=st.columns(3)
     a.markdown('<div class="card"><h3>📘 7 Topics</h3><p>Definitions, concepts and Python syntax.</p></div>',unsafe_allow_html=True)
