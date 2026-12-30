@@ -1,0 +1,4 @@
+streamlit>=1.36
+numpy>=1.26
+numba>=0.59
+# Optional: install MPI runtime then pip install mpi4py
